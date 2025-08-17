@@ -2,6 +2,8 @@
 
 Study on GSL numerical ODE integrator using the [RKF45](https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta%E2%80%93Fehlberg_method) algorithm. The program solves the [Lorenz system](https://en.wikipedia.org/wiki/Lorenz_system). Then, it shows a plot of the trajectory projected in the $(x, z)$ plane. The code uses [`cplotlib`](https://github.com/joaoreboucas1/cplotlib) for the plotting.
 
+![Program output](./lorenz.jpg)
+
 ## Compiling
 
 We provide a `Makefile` with installation instructions. The program depends on `gsl` and Python libraries.

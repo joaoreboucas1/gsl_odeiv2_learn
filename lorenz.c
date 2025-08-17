@@ -52,6 +52,6 @@ int main() {
     cpl_plot(x, z, "");
     cpl_xlabel("x");
     cpl_ylabel("z");
-    cpl_show();
+    cpl_savefig("lorenz.jpg");
     return 0;
 }
